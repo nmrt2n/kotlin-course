@@ -1,7 +1,5 @@
 package org.example.lesson_24
 
-import java.math.BigInteger
-
 //Создай функцию, которая принимает список чисел и возвращает среднее арифметическое всех чётных чисел этого списка.
 //С помощью require проверь, что список не пустой.
 //
@@ -116,5 +114,7 @@ fun main3() {
             .filter { it.value > 1 }
             .keys
     }
+
+    println(duplicate3(listOf(1, 1, 2, 3, 3, 4, 5, 7, 7)))
 }
 
